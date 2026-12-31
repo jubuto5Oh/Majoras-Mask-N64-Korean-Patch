@@ -4,6 +4,10 @@
 
 버전은 게임에 적용되는 패치의 변경을, 같은 버전 안의 개정 번호는 패치에 기록한 배포 정보의 변경을 나타냅니다. 날짜는 동봉된 Readme 기준입니다.
 
+## [1.7.1 · 배포본 개정 1](https://github.com/jubuto5Oh/Majoras-Mask-N64-Korean-Patch/releases/tag/v1.7.1-r1) · 2026-12-31
+
+- 액션 아이콘 22개의 글자 조형을 수정.
+
 ## [1.7 · 배포본 개정 1](https://github.com/jubuto5Oh/Majoras-Mask-N64-Korean-Patch/releases/tag/v1.7-r1) · 2026-12-30
 
 - 메시지 7곳의 표현과 말투를 수정.
