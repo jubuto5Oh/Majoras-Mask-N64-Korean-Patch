@@ -56,7 +56,7 @@ Windows 11
 
 텍스처 팩은 별도 자료이며 패치에 포함되지 않습니다. Nintendo 64 실기 테스트는 진행 중에 있습니다.
 
-**1.7.1 r1 최신 패치 버전은 아직 테스트되지 않았습니다!**
+**1.8.1 r1 최신 패치 버전은 아직 테스트되지 않았습니다!**
 
 ## 문제 발견 시
 
@@ -69,4 +69,4 @@ Windows 11
 
 - 패치를 소개할 때는 제작자명과 [원배포처](https://github.com/jubuto5Oh/Majoras-Mask-N64-Korean-Patch) 링크를 함께 적어 주십시오.
 - 패치 파일의 무단 재업로드와 유상 판매를 금합니다. 원본 ROM과 패치 완료 ROM은 공유하지 마십시오.
-- Noto Sans CJK KR, Noto Serif CJK KR, Galmuri11을 변환한 글자표에는 SIL Open Font License 1.1이 적용됩니다. 서체별 고지와 라이선스 전문은 배포용 ZIP의 `licenses` 폴더에 있습니다.
+- 카카오 큰글씨(Kakao Big Sans Regular), Noto Sans CJK KR, Noto Serif CJK KR, Galmuri11을 변환한 글자표에는 SIL Open Font License 1.1이 적용됩니다. 서체별 고지와 라이선스 전문은 배포용 ZIP의 `licenses` 폴더에 있습니다.
